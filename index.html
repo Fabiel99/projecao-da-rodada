@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeção da Rodada — Carioca 2027</title>
+  <meta name="description" content="Futebol rodada a rodada, com você. Projeção do Campeonato Carioca 2027, sua projeção e ranking dos que mais acertam.">
+  <meta name="theme-color" content="#06281f">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="logo" src="assets/logo.png" alt="Projeção da Rodada">
+    <div>
+      <p class="eyebrow">Campeonato Carioca 2027</p>
+      <h1>Projeção da Rodada</h1>
+      <p class="slogan">Futebol rodada a rodada, com você.</p>
+      <p class="sub">Acompanhe, projete e se divirta: cinco agentes analisam cada jogo, a gente simula o campeonato 10 mil vezes e a sua projeção entra no jogo.</p>
+      <p id="status" class="status" role="status">Carregando a projeção…</p>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Seções do app">
+    <button data-tab="projecao" class="active">Projeção</button>
+    <button data-tab="tabela">Tabela e jogos</button>
+    <button data-tab="agentes">Agentes</button>
+    <button data-tab="minha">Minha projeção</button>
+    <button data-tab="ranking">Ranking</button>
+    <button data-tab="metodo">Método</button>
+  </nav>
+  <main>
+    <section id="tab-projecao" class="panel active"></section>
+    <section id="tab-tabela" class="panel"></section>
+    <section id="tab-agentes" class="panel"></section>
+    <section id="tab-minha" class="panel"></section>
+    <section id="tab-ranking" class="panel"></section>
+    <section id="tab-metodo" class="panel"></section>
+  </main>
+  <footer>
+    <p>Projeção da Rodada · Acompanhe, projete e se divirta.</p>
+    <p class="small">Probabilidades são estimativas de um modelo, não garantia de resultado. Sem escudos oficiais: só nomes e cores genéricas.</p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
