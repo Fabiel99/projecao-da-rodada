@@ -1,6 +1,5 @@
-// Configuração pública do Supabase.
-// Fabio: depois de criar o projeto, cole aqui a Project URL e a chave
-// publicável (publishable/anon) do Supabase. Nunca cole a service_role.
-export const SUPABASE_URL = "COLE_AQUI_A_URL_DO_SUPABASE";
-export const SUPABASE_PUBLISHABLE_KEY = "COLE_AQUI_A_CHAVE_PUBLICAVEL";
+// Configuração pública do Supabase (projeto projecao-da-rodada).
+// A chave publishable é pública por desenho; a proteção é o RLS.
+export const SUPABASE_URL = "https://jrpjiqjmgpwabtluujkb.supabase.co";
+export const SUPABASE_PUBLISHABLE_KEY = "sb_publishable__0bPZYa4Ej7bgvLOLtcBzg_2hVmqJnK";
 export const YOUTUBE_CHANNEL_URL = ""; // opcional: link do canal Projeção da Rodada
